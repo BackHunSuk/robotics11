@@ -1,6 +1,10 @@
 import pickle 
 
 class Student:
+    #생성자를 하나밖에 못만든다.  
+    #그래서 매개변수 기본값을 써서 다양한 객체 생성방식을 제안한다
+    #Student(), Student("이미지"), Student("홍길동", 90) .......
+    #Student(name="이정현", mat=90)
     def __init__(self, name="", kor=0, eng=0, mat=0):
         self.name = name 
         self.kor = kor 

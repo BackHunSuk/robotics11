@@ -13,6 +13,7 @@ def toUpper(s):  #소문자를 대문자로 바꿔보자
         temp = temp + c
     return temp   
 
+print(__name__)
 if __name__ == "__main__":
     print( isEven(4))
     print( isEven(3))

@@ -1,6 +1,12 @@
 #성적처리 3명이면 
 #name1, name2, name3
 #list타입 => 배열 
+"""
+여러줄에 걸쳐 주석을 쓸때
+"""
+'''
+이것도
+'''
 words = ["red", "green", "blue"]  #list타입, 인덱싱과 슬라이싱을 지원한다 
 print( words[0] ) #indexing 
 print( words[1] )
@@ -17,6 +23,7 @@ print( words )
 print("단어개수", len(words))
 print("red개수", words.count("red"))
 print("red위치", words.index("red"))
+
 if words.count("yellow") :  #1 True, 0 False 
     print("yellow 위치", words.index("yellow"))
 else:
@@ -28,23 +35,27 @@ if  "yellow" in words :
 else:
     print("yello는 없다")
 
+#슬라이싱 -  [시작:종료:증감치]
 print( words[::-1]) 
-
+print( words[:3]) #마지막거 빼고 출력 0,1,2
+print(words[3:]) #3,4, 마지막까지 
 #인덱싱- list타입의 경우에는 인덱싱을 통해 값 변경가능 , 문자열은 indexing을 통한 값 변경불가  
 words[0]="white"
 print( words )
+
 
 #list , tuple, str 이 비슷한 기능 = 인덱싱과 슬라이싱 
 #list 타입은 데이터를 읽고 쓰기 둘다 가능, words[0]='white'
 #tuple과 str타입을 읽어오기만 쓰기 블가능 
 
 s = "white"
-#s[0] ='W' #문자열의 경우는 인덱싱을 통한 값 변경은 불가능하다. 
+s[0] ='W' #문자열의 경우는 인덱싱을 통한 값 변경은 불가능하다. 
 s = s.replace("w", "W")
 print( s )
 s = "white"
 s2 = "W"+s[1:] # [1:] 1번방 문자부터 나머지 문자 전체를 - 슬라이싱, 파이썬
 print( s2)
+
 
 #extend  함수 - 리스트와 리스트를 합친다. 
 words.extend( ["brown", "violet", "puple", "magenta"])

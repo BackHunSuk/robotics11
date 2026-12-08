@@ -2,9 +2,10 @@ for i in [1,2,3,4,5,6,7,8,9,10]:
     print(i)
 
 #range(시작,종료,증감치)  시작값부터 시작해서 종료값-1까지 증감치를 가지고 생성해낸다 
-print( range(1,11) )
+print( list(range(1,11)) )
 for i in range(1,11):
     print(i) 
+
 
 a = list(range(1,11))
 print(a)
@@ -35,13 +36,14 @@ print( ord('1'))
 print( chr(49))
 print( chr(65))
 
+
 #for문을 써서 알파벳 A~Z까지 출력하기  
 
 for i in range(ord('A'), ord('Z')+1):
     print( chr(i), end='')
 print() 
 
-
+'''
 #키보드로부터 문장을 입력받아서  각 문자의 개수 
 #  A  ===> 5       대소문자 구분하지 않고 
 #  B  ===> 0   조건식 and 조건식   조건식 or 조건식 
@@ -70,3 +72,4 @@ for i in sentence.lower():
 
 for item in result.items():
     print(item)
+'''

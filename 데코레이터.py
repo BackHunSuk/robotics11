@@ -19,8 +19,10 @@ def hello():
     print("Hello") 
 
 hello() 
+
 #decorator1에게 납치당함 
 #->wrapper -> func()를 통해 함수호출
+
 import time 
 def time_decorator( callback ):
     def innerfunction():
